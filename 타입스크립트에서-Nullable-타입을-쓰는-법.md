@@ -1,4 +1,4 @@
-타입스크립트로 작성된 코드를 보다가 `data!.list`이렇게 쓰여있는 코드를 발견하고 찾아보았는데 타입스크립트에 느낌표라는 operator가 있음을 알게되었다. 
+타입스크립트로 작성된 코드를 보다가 `data!.list`이렇게 쓰여있는 코드를 발견하고 찾아보았는데 타입스크립트에 느낌표 operator가 있다는 것을 알게되었다. 
 https://www.typescriptlang.org/docs/handbook/advanced-types.html#nullable-types
 
 
@@ -25,7 +25,7 @@ function getFirstCharacter(name: string) {
 
 타입스크립트로 자바스크립트의 단점을 극복하고 빚을 지지 말자!
 
-null 을 만든 사람조차도 자신의 십억짜리 실수라고 말하고 있다...
+null 을 만든 사람조차도 그건 자신의 십억짜리 실수라고 말하고 있다...
 >  In that 2009 reference Hoare describes his invention as a "billion-dollar mistake"
 >
 > https://en.wikipedia.org/wiki/Null_pointer#History
